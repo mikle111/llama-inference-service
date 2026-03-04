@@ -194,3 +194,4 @@ public class MistralChatFormatter : IChatFormatter
 ## Links
 
 - [LLamaSharp](https://github.com/SciSharp/LLamaSharp)
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
