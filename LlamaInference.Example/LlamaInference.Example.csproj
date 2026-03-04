@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\LlamaInference\LlamaInference.csproj" />
+    </ItemGroup>
+    
+    <ItemGroup>
+        <PackageReference Include="LLamaSharp.Backend.Cuda12" Version="0.26.0" />
+    </ItemGroup>
+    
+    <ItemGroup>
+      <Content Include="..\assets\cheese_quest.jpeg">
+        <Link>cheese_quest.jpeg</Link>
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </Content>
+    </ItemGroup>
+
+</Project>
